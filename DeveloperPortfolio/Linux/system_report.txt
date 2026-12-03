@@ -1,0 +1,30 @@
+LINUX SYSTEM REPORT
+Student Name: Guhika Saha
+Course: B.Tech CSE (AI & ML)
+Linux Environment: Alpine Linux 3.21
+Date: 2 December 2026
+Linux User: Coddy virtual environment
+
+SYSTEM INFORMATION:
+Linux localhost 6.18.60 #1 SMP Fri Nov 6 01:00:46 UTC 2026 x86_64 GNU/Linux
+
+OPERATING SYSTEM:
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.21.10
+PRETTY_NAME="Alpine Linux v3.21"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+
+MEMORY:
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G      359.9M        3.2G        2.8M      257.1M        3.2G
+Swap:             0           0           0
+
+DIRECTORY CONTENTS:
+total 4
+drwx------ 4 1072 1072 100 Dec  2 11:54 .
+drwx------ 3 1072 1072 100 Dec  2 11:54 ..
+drwx------ 2 1072 1072  40 Dec  2 11:54 .cache
+drwx------ 2 1072 1072  40 Dec  2 11:54 .tmp
+-rw-r--r-- 1 1072 1072 711 Dec  2 11:54 system_report.txt
